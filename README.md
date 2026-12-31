@@ -5,7 +5,7 @@
 </picture>
 </p>
 
-<p align="center"><b>ADITYA DHAGE</b> · UNLEASH THE UNLIMIT</p>
+<p align="center"><b>ADITTYA DHAGE</b> · UNLEASH THE UNLIMIT</p>
 
 
 #### Telemetry
