@@ -1,0 +1,20 @@
+# Redraws the profile README once a day. Made by README Templates (https://github.com/Dr-At0mic/README-Templates).
+# To stop it, delete this file or turn the workflow off in the Actions tab.
+name: Refresh profile README
+
+on:
+  schedule:
+    - cron: '43 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: refresh-readme
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: Dr-At0mic/README-Templates@v1.9.1

@@ -1,0 +1,25 @@
+{
+  "about": "Settings for the daily README refresh. Publish again from README Templates to change them.",
+  "version": 1,
+  "template": "singularity",
+  "readmeSha": "166aa8bfb9bb3ef37b08d6a82482d1f939569eec",
+  "fields": {
+    "name": "ADITTYA DHAGE",
+    "headline": "UNLEASH THE UNLIMIT",
+    "location": "",
+    "intro": "",
+    "now": "",
+    "website": "",
+    "email": "",
+    "links": [],
+    "sponsorBadge": true,
+    "featured": [
+      "MedRoute",
+      "Fraudgraph",
+      "Terashield",
+      "Roadtwin"
+    ],
+    "sponsorWall": false,
+    "templateData": {}
+  }
+}
